@@ -1,0 +1,254 @@
+
+*{
+box-sizing: border-box;
+margin: 0;
+}
+body
+{
+font-family: "Montserrat", Arial, sans-serif;
+display: flex;
+margin: 0;
+}
+header
+{
+top: 0;
+width: 22%;
+height: 100vh;
+position: sticky;
+}
+#section3
+{
+display: flex;
+height: 110vh;
+width: 77%;
+flex-wrap: wrap;
+padding: 0;
+justify-content: center;
+padding: 0;
+}
+.todos:hover
+{
+color: black;
+border-bottom: 2px solid black;
+}
+a
+{
+text-decoration: none;
+color: black;
+opacity: 50%;
+transition: 0.3s;
+margin: auto;
+}
+a:hover
+{
+color: black;
+transition: all 0.3s;
+opacity: 100%;
+}
+li
+{
+display: flex;
+flex-direction: column;
+left: 100px;
+padding-bottom: 5%;
+font-weight: 600;
+}
+#Contact
+{
+padding-bottom: 45%;
+}
+ul
+{
+list-style: none;
+text-align: center;
+padding: 0;
+}
+.img1
+{
+width: 170px;
+height: 180px;
+border-radius: 50%;
+object-fit: cover;
+display: block;
+margin-left: auto;
+margin-right: auto;
+padding-bottom: 0%;
+}
+.louie
+{
+opacity: 100%;
+font-size: 500;
+font-weight: 600;
+}
+.louie1
+{
+font-size: 600;
+margin-bottom: 6%;
+}
+#img
+{
+margin-bottom: -6%;
+}
+#img2
+{
+width: 50%;
+height: 100vh;
+object-fit: cover;
+}
+#section1
+{
+height: 100vh;
+width: 50%;
+z-index: 99;
+display: flex;
+flex-direction: column;
+}
+#Hello
+{
+opacity: 30%;
+color: black;
+font-weight: 300;
+}
+#span1
+{
+font-size: 40px;
+font-weight: 700;
+padding: 0;
+}
+#photo
+{
+color: khaki;
+}
+#Smith
+{
+font-family: "Herr Von Muellerhoff", cursive;
+font-weight: 400;
+font-style: normal;
+font-size: 40px;
+}
+#America
+{
+opacity: 27%;
+color: black;
+}
+#div2
+{
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding-top: 30%;
+padding-left: 6.5%;
+}
+.pngs
+{
+width: 30px;
+height: 30px;
+color: black;
+}
+#pngs1
+{
+display: flex;
+}
+.a1
+{
+padding-right: 3%;
+}
+#div3
+{
+flex-wrap: wrap;
+font-weight: 700;
+font-size: 18px;
+width: 750px;
+text-align: center;
+}
+.imgs
+{
+width: 210px;
+height: 210px;
+position: relative;
+object-fit: cover;
+display: block;
+transition: 0.5s;
+}
+.imgs:hover
+{
+transition: all 0.5s;
+color: black;
+opacity: 50%;
+}
+#todos2 .p1
+{
+text-align: center;
+}
+.p1
+{
+padding-bottom: 7.5%;
+padding-top: 6.5%;
+font-size: 20px;
+opacity: 80%;
+}
+
+.todas_imagens{
+display: flex;
+flex-direction: row;
+}
+#todos2
+{
+display: flex;
+flex-direction: column;
+align-items: center;
+padding-top: 3%;
+padding-bottom: 10%;
+}
+#footer1
+{
+height: 40vh;
+}
+footer
+{
+width: 99%;
+height: 440px;
+background-color: #242423;
+right: 0;
+}
+#div4
+{
+display: flex;
+flex-wrap: nowrap;
+}
+.divises
+{
+display: flex;
+flex-wrap: wrap;
+flex-direction: column;
+padding-right: 12%;
+}
+#divu
+{
+height: 100px;
+width: 100px;
+object-fit: cover;
+display: block;
+position: relative;
+padding-bottom: 60%;
+}
+.imgs2
+{
+height: 100.3px;
+width: 100.3px;
+}
+.aaaaaa
+{
+display: flex;
+flex-wrap: nowrap;
+}
+#p2
+{
+display: flex;
+flex-wrap: nowrap;
+}
+.dois
+{
+color: black;
+border-bottom: 2px solid black;
+}

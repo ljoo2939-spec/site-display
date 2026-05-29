@@ -1,0 +1,184 @@
+*{
+padding: 0;
+box-sizing: border-box;
+margin: 0;
+}
+body
+{
+font-family: "Montserrat", Arial, sans-serif;
+display: flex;
+flex-direction: row;
+width: 100%;
+overflow-x: hidden;
+}
+header
+{
+width: 22%;
+height: 100vh;
+position: sticky;
+}
+.todos:hover
+{
+color: black;
+border-bottom: 2px solid black;
+}
+a
+{
+text-decoration: none;
+color: black;
+opacity: 50%;
+transition: 0.4s;
+margin: auto;
+}
+a:hover
+{
+color: black;
+transition: all 0.4s;
+opacity: 100%;
+}
+li
+{
+display: flex;
+flex-direction: column;
+left: 100px;
+padding-bottom: 5%;
+font-weight: 600;
+}
+#Contact
+{
+padding-bottom: 45%;
+}
+ul
+{
+list-style: none;
+text-align: center;
+padding: 0;
+}
+.img1
+{
+width: 170px;
+height: 180px;
+border-radius: 50%;
+object-fit: cover;
+display: block;
+margin-left: auto;
+margin-right: auto;
+padding-bottom: 0%;
+}
+.louie
+{
+opacity: 100%;
+font-size: 500;
+font-weight: 600;
+}
+.louie1
+{
+font-size: 600;
+margin-bottom: 6%;
+}
+#img
+{
+margin-bottom: -6%;
+}
+#sec1
+{
+width: 100%;
+height: 240px;
+background-color: #ccb78f;
+display: flex;
+flex-direction: column;
+flex-wrap: wrap;
+justify-content: center;
+padding-left: 8%;
+}
+#h11
+{
+font-size: 41px;
+}
+#div1
+{
+display: flex;
+width: 100%;
+justify-content: space-evenly;
+gap: 40px;
+padding: 50px 20px;
+flex-wrap: wrap;
+}
+#principal
+{
+display: flex;
+flex-direction: column;
+width: 78%;
+}
+.h12
+{
+font-size: 22px;
+}
+.div2
+{
+flex-direction: column;
+align-items: center;
+text-align: center;
+display: flex;
+width: 28%;
+min-width: 220px;
+margin-bottom: 30px;
+}
+#a
+{
+padding: 0;
+}
+#footer1
+{
+height: 40vh;
+}
+footer
+{
+width: 100%;
+height: 440px;
+clear: both;
+background-color: #242423;
+display: block;
+color: white;
+}
+#div4
+{
+display: flex;
+flex-wrap: nowrap;
+}
+.divises
+{
+display: flex;
+flex-wrap: wrap;
+flex-direction: column;
+padding-right: 12%;
+}
+#divu
+{
+height: 100px;
+width: 100px;
+object-fit: cover;
+display: block;
+position: relative;
+padding-bottom: 60%;
+}
+.imgs2
+{
+height: 100.3px;
+width: 100.3px;
+}
+.aaaaaa
+{
+display: flex;
+flex-wrap: nowrap;
+}
+#p2
+{
+display: flex;
+flex-wrap: nowrap;
+}
+.dois
+{
+color: black;
+border-bottom: 2px solid black;
+}
